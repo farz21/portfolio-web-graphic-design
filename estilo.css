@@ -1,0 +1,496 @@
+/* ============================= RESET / TIPOGRAFÍA ============================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ============================= BODY ============================= */
+body {
+  background-color: #F4F4F4;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* ============================= HEADER ============================= */
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #4A6FA5, #7B93C1);
+  color: white;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 8px;
+}
+
+header p {
+  font-weight: 600;
+  opacity: 0.95;
+}
+
+/* Foto de perfil */
+.profile-photo {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-top: 12px;
+  border: 3px solid rgba(255,255,255,0.2);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+  transition: transform 0.25s ease;
+}
+
+.profile-photo:hover {
+  transform: scale(1.05);
+}
+
+/* ============================= SECCIONES ============================= */
+section {
+  max-width: 1100px; /* Incrementado para dar más aire a la grilla expandida */
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+h2 {
+  color: #1E3A8A;
+  margin-bottom: 25px;
+  font-size: 1.6rem;
+  border-bottom: 2px solid #E0E0E0;
+  padding-bottom: 8px;
+}
+
+/* ============================= PROYECTOS (GRID MODERNA) ============================= */
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  justify-content: center;
+}
+
+.project {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  padding: 20px;
+  text-align: left; /* Alineación a la izquierda mejora la legibilidad de descripciones largas */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Mantiene los textos alineados uniformemente */
+}
+
+.project:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+.project h3 {
+  font-size: 1.15rem;
+  color: #1E3A8A;
+  margin: 12px 0 8px 0;
+}
+
+.project p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.project strong {
+  color: #333;
+}
+
+/* ============================= ARCHIVOS / VIDEO ============================= */
+.project-file {
+  width: 100%;
+  height: auto;
+  max-height: 320px;
+  object-fit: contain; /* Evita que las imágenes verticales o cuadradas se deformen */
+  background-color: #fafafa;
+  border-radius: 8px;
+  display: block;
+  border: 1px solid #E5E7EB; /* Borde sutil gris en lugar de negro puro */
+}
+
+.video-wrapper {
+  position: relative;
+  width: 100%;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  border: 1px solid #E5E7EB;
+}
+
+.project-video {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+}
+
+/* Botón Play overlay */
+.play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 50px;
+  color: rgba(255, 255, 255, 0.9);
+  text-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+  cursor: pointer;
+}
+
+.video-wrapper:hover .play-button {
+  transform: translate(-50%, -50%) scale(1.1);
+  opacity: 1;
+}
+
+a {
+  color: #1E3A8A;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* ============================= BOTON YOUTUBE ============================= */
+#youtube {
+  text-align: center;
+}
+
+.youtube-button {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #FF0000;
+  color: white;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.youtube-button:hover {
+  background-color: #CC0000;
+}
+
+/* ============================= CONTACTO ============================= */
+.contact-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.contact-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact-email {
+  background-color: #1E3A8A;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.contact-email:hover {
+  background-color: #0D3B66;
+}
+
+.contact-email-text {
+  margin-top: 4px;
+  font-size: 0.95rem;
+  color: #222;
+}
+
+.contact-whatsapp {
+  background-color: #25D366;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.contact-whatsapp:hover {
+  background-color: #1EBE56;
+}
+
+/* ============================= FOOTER ============================= */
+footer {
+  text-align: center;
+  padding: 24px;
+  background-color: #E0E0E0;
+  color: #333;
+  margin-top: 8px;
+}
+
+footer a.footer-icon svg {
+  width: 24px;
+  height: 24px;
+  vertical-align: middle;
+  fill: #1E3A8A;
+  transition: transform 0.3s ease, fill 0.3s ease;
+  margin-left: 10px;
+}
+
+footer a.footer-icon:hover svg {
+  transform: scale(1.2);
+  fill: #0D3B66;
+}
+
+/* ============================= RESPONSIVE ============================= */
+@media (max-width: 600px) {
+  header {
+    padding: 40px 12px;
+  }
+  h1 {
+    font-size: 1.8rem;
+  }
+  .projects-container {
+    grid-template-columns: 1fr; /* Una columna fluida en móviles */
+  }
+}
+
+@media (min-width: 768px) {
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    padding: 60px 40px;
+    text-align: left;
+  }
+
+  header h1,
+  header p {
+    display: block;
+    flex: 1 1 auto;
+  }
+
+  .profile-photo {
+    width: 180px;
+    height: 180px;
+  }
+  
+  .contact-buttons {
+    flex-direction: row;
+    justify-content: center;
+    gap: 40px;
+  }
+}
+/* ============================= SECCIÓN SOBRE MÍ & CERTIFICADO ============================= */
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+}
+
+.about-text {
+  width: 100%;
+}
+
+.certificate-card {
+  background: white;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  padding: 16px;
+  max-width: 380px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.certificate-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.certificate-card a {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.certificate-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  border: 1px solid #F3F4F6;
+}
+
+/* Efecto hover sobre el documento */
+.certificate-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(30, 58, 138, 0.85); /* Tono azul alineado a tu paleta con transparencia */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.certificate-overlay span {
+  color: white;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 2px solid white;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+.certificate-card a:hover .certificate-overlay {
+  opacity: 1;
+}
+
+.certificate-info h4 {
+  font-size: 1rem;
+  color: #1E3A8A;
+  margin: 14px 0 4px 0;
+  font-weight: 600;
+}
+
+.certificate-info p {
+  font-size: 0.8rem;
+  color: #666;
+  margin: 0;
+}
+
+/* Ajuste de diseño para pantallas de escritorio */
+@media (min-width: 768px) {
+  .about-content {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  .about-text {
+    flex: 1;
+  }
+  .certificate-card {
+    flex: 0 0 340px; /* Tamaño fijo para la tarjeta en pantallas grandes */
+  }
+}
+/* ============================= MODAL VISOR DE IMÁGENES ============================= */
+.project-file, .certificate-img {
+  cursor: pointer; /* Le avisa al usuario que se puede hacer clic */
+}
+
+.modal {
+  display: none; 
+  position: fixed;
+  z-index: 2000; 
+  padding-top: 60px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.9); /* Fondo negro semitransparente */
+  backdrop-filter: blur(5px); /* Efecto de desenfoque moderno */
+}
+
+.modal-content {
+  margin: auto;
+  display: block;
+  max-width: 90%;
+  max-height: 80vh;
+  object-fit: contain;
+  border-radius: 4px;
+  animation: zoomEffect 0.3s ease;
+}
+
+@keyframes zoomEffect {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.close-modal {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.close-modal:hover {
+  color: #FF0000;
+}
+
+@media (max-width: 768px) {
+  .modal-content {
+    max-width: 95%;
+    padding-top: 40px;
+  }
+}
+/* ============================= ANIMACIÓN DE ENTRADA SUAVE ============================= */
+section {
+  animation: fadeInUp 0.8s ease-out both;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* ============================= SECCIÓN BOTONES EXTERNOS ============================= */
+#external-links {
+  text-align: center;
+}
+
+.links-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 15px;
+}
+
+.behance-button {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #0057ff; /* Azul oficial de Behance */
+  color: white;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.behance-button:hover {
+  background-color: #0040bc;
+  transform: translateY(-2px);
+}
+
+.youtube-button {
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.youtube-button:hover {
+  transform: translateY(-2px);
+}
+
+/* Distribución horizontal en pantallas medianas y grandes */
+@media (min-width: 600px) {
+  .links-container {
+    flex-direction: row;
+    gap: 24px;
+  }
+}
